@@ -1,0 +1,9 @@
+Bản code này bao gồm các chức năng sau:
+1. Đóng mở
+2. Led xanh sáng khi tủ đóng
+3. Led đỏ sáng khi tủ mở
+
+Cải tiến:
+1. Nếu chốt mở mà tủ không được mở ra quá 5 giây : cửa sẽ tự khóa lại
+2. Nếu đóng cửa thì sau 1 giây cửa sẽ tự khóa lại
+3. Nếu để cửa mở không trong 10 giây : cả 2 đèn đỏ và xanh cùng sáng và có còi buzzer (chưa bổ sung)
